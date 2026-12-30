@@ -2,8 +2,8 @@
 
 ## Thông tin sinh viên
 
-- **Họ và tên:** [Điền họ tên]
-- **Lớp:** [Điền lớp]
+- **Họ và tên:** Huỳnh Quốc Lợi
+- **Lớp:** ĐHCNTT24E-IT
 - **MSSV:** `0024419432`
 - **GitHub:** https://github.com/loicd217/IN4203-KT-0024419432.git
 
@@ -11,16 +11,16 @@
 
 ## Phần 1 – Chức năng bắt buộc (8/8 hoàn thành)
 
-| TT | Chức năng | Kết quả | File thực hiện |
-|---|---|---|---|
-| 1 | Mở ứng dụng, tiêu đề `"Homestay - 0024419432"` | xong | `App.tsx`, `theme.ts` |
-| 2 | Thẻ homestay (props, chữ cái đầu, tên, khu vực, giá `"350.000 đ"`) | xong | `components/HomestayCard.tsx`, `utils/homestayImages.ts` |
-| 3 | Danh sách 6 homestay (`fetchHomestays()`, `ActivityIndicator`, `FlatList`) | xong | `screens/HomeScreen.tsx` |
-| 4 | Tìm kiếm theo tên (không phân biệt hoa/thường, `"Không tìm thấy"`) | xong | `screens/HomeScreen.tsx` |
-| 5 | Chi tiết (tên, giá, mô tả, khoảng cách `distanceKm()` làm tròn 1 chữ số) | xong | `screens/DetailScreen.tsx` |
-| 6 | Đặt phòng (Họ tên, SĐT 10 số bắt đầu bằng `0`, `Switch` ăn sáng, báo lỗi) | xong | `screens/BookingScreen.tsx` |
-| 7 | `Modal` xác nhận (`Huỷ` giữ dữ liệu, `Đồng ý` báo thành công về `Home`) | xong | `screens/BookingScreen.tsx` |
-| 8 | Cử chỉ `onLongPress` bật/tắt yêu thích (hiện/ẩn trái tim đỏ) | xong | `components/HomestayCard.tsx`, `screens/HomeScreen.tsx`, `context/FavoritesContext.tsx` |
+| TT  | Chức năng                                                                  | Kết quả | File thực hiện                                                                          |
+| --- | -------------------------------------------------------------------------- | ------- | --------------------------------------------------------------------------------------- |
+| 1   | Mở ứng dụng, tiêu đề `"Homestay - 0024419432"`                             | xong    | `App.tsx`, `theme.ts`                                                                   |
+| 2   | Thẻ homestay (props, chữ cái đầu, tên, khu vực, giá `"350.000 đ"`)         | xong    | `components/HomestayCard.tsx`, `utils/homestayImages.ts`                                |
+| 3   | Danh sách 6 homestay (`fetchHomestays()`, `ActivityIndicator`, `FlatList`) | xong    | `screens/HomeScreen.tsx`                                                                |
+| 4   | Tìm kiếm theo tên (không phân biệt hoa/thường, `"Không tìm thấy"`)         | xong    | `screens/HomeScreen.tsx`                                                                |
+| 5   | Chi tiết (tên, giá, mô tả, khoảng cách `distanceKm()` làm tròn 1 chữ số)   | xong    | `screens/DetailScreen.tsx`                                                              |
+| 6   | Đặt phòng (Họ tên, SĐT 10 số bắt đầu bằng `0`, `Switch` ăn sáng, báo lỗi)  | xong    | `screens/BookingScreen.tsx`                                                             |
+| 7   | `Modal` xác nhận (`Huỷ` giữ dữ liệu, `Đồng ý` báo thành công về `Home`)    | xong    | `screens/BookingScreen.tsx`                                                             |
+| 8   | Cử chỉ `onLongPress` bật/tắt yêu thích (hiện/ẩn trái tim đỏ)               | xong    | `components/HomestayCard.tsx`, `screens/HomeScreen.tsx`, `context/FavoritesContext.tsx` |
 
 ---
 
@@ -54,10 +54,10 @@
 
 ## Minh chứng
 
-Thư mục `MinhChung/` hiện chỉ có `README.md`. Vui lòng bổ sung ảnh chụp màn hình trước khi nộp và cập nhật tên file tại đây:
+Danh sách 5 ảnh chụp màn hình trong thư mục `MinhChung/`:
 
-- `MinhChung/README.md` *(đã có)*
-- `[ ]` Ảnh màn hình danh sách lưới 2 cột & chip lọc (`HomeScreen`)
-- `[ ]` Ảnh màn hình chi tiết (`DetailScreen`)
-- `[ ]` Ảnh màn hình đặt phòng, Bottom Sheet ngày/giờ & Modal xác nhận (`BookingScreen`)
-- `[ ]` Ảnh màn hình lịch sử & huỷ phòng (`HistoryScreen`)
+- [`MinhChung/giao-dien-chinh.jpg`](MinhChung/giao-dien-chinh.jpg) — Màn hình danh sách lưới 2 cột, tìm kiếm & chip lọc (`HomeScreen`)
+- [`MinhChung/chi-tiet-phong.jpg`](MinhChung/chi-tiet-phong.jpg) — Màn hình chi tiết homestay (`DetailScreen`)
+- [`MinhChung/dien-thong-tin-dat-phong.jpg`](MinhChung/dien-thong-tin-dat-phong.jpg) — Màn hình điền thông tin đặt phòng & chọn ngày/giờ (`BookingScreen`)
+- [`MinhChung/xác-nhan-dat-phong.jpg`](MinhChung/xác-nhan-dat-phong.jpg) — Modal xác nhận đặt phòng (`BookingScreen`)
+- [`MinhChung/huy-phong.jpg`](MinhChung/huy-phong.jpg) — Màn hình lịch sử & huỷ phòng (`HistoryScreen`)
