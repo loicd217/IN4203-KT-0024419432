@@ -13,4 +13,5 @@ export type RootStackParamList = {
   Home: undefined;
   Detail: { homestay: Homestay };
   Booking: { homestay: Homestay };
+  History: undefined;
 };
